@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 46 — The Thinking Machines: Artificial Intelligence</title>
+<link rel="stylesheet" href="colors_and_type.css">
+<link rel="stylesheet" href="lesson5.css">
+<link rel="stylesheet" href="lesson6.css">
+<link rel="stylesheet" href="lesson9.css">
+<link rel="stylesheet" href="lesson25.css">
+<link rel="stylesheet" href="lesson26.css">
+<link rel="stylesheet" href="lesson30.css">
+<link rel="stylesheet" href="lesson32.css">
+<link rel="stylesheet" href="lesson33.css">
+<link rel="stylesheet" href="lesson34.css">
+<link rel="stylesheet" href="lesson35.css">
+<link rel="stylesheet" href="lesson36.css">
+<link rel="stylesheet" href="lesson37.css">
+<link rel="stylesheet" href="lesson37b.css">
+<link rel="stylesheet" href="lesson38.css">
+<link rel="stylesheet" href="lesson39.css">
+<link rel="stylesheet" href="lesson40.css">
+<link rel="stylesheet" href="lesson41.css">
+<link rel="stylesheet" href="lesson42.css">
+<link rel="stylesheet" href="lesson43.css">
+<link rel="stylesheet" href="lesson44.css">
+<link rel="stylesheet" href="lesson46.css">
+<style>html,body{margin:0;background:#08323A;}deck-stage:not(:defined){visibility:hidden;}a{color:#3E63C8;}a:hover{color:#0C5A48;}</style>
+</head>
+<body>
+<template id="__bundler_thumbnail"><svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><rect width="512" height="512" fill="#127C7A"></rect><rect x="136" y="120" width="240" height="200" rx="40" fill="#8FD3F4" stroke="#0C5A48" stroke-width="14"></rect><rect x="176" y="160" width="160" height="110" rx="20" fill="#0C5A48"></rect><circle cx="220" cy="214" r="14" fill="#84E6A4"></circle><circle cx="292" cy="214" r="14" fill="#84E6A4"></circle><path d="M256 120V70" stroke="#0C5A48" stroke-width="14"></path><circle cx="256" cy="62" r="20" fill="#FFD86B" stroke="#0C5A48" stroke-width="12"></circle><text x="256" y="450" font-family="Arial" font-size="96" font-weight="bold" text-anchor="middle" fill="#FFD86B">46</text></svg></template>
+<deck-stage width="1920" height="1080">
+
+<section data-label="Title">
+<div class="slide ss-mint" data-screen-label="Title">
+<div class="bits" data-bits="16" data-left="1"></div>
+<div class="pad" style="padding:60px 88px 110px;flex-direction:row;gap:70px;align-items:center;z-index:2;">
+<div style="flex:1;">
+<span class="eyebrow">🤖 Fact Files · Lesson 46</span>
+<h1 class="ss-title" style="margin-top:30px;font-size:116px;"><span class="c1">The Thinking</span><br><span class="c3">Machines!</span></h1>
+<p class="lead" style="margin-top:30px;max-width:960px;font-weight:700;font-size:32px;">Hello, detective! 🐾 Today we find out what <strong>AI</strong> really is — how a computer can <strong>learn</strong>, who first dreamed it up — then we meet some brilliant <strong>personality idioms</strong>! 🥚🍪⚡</p>
+</div>
+<div style="flex:none;width:620px;"><div class="kh-frame up" style="transform:rotate(2deg);--h:600px;"><img src="ai/robot-blue.jpg" alt="A friendly blue toy robot with a screen face and a little antenna"></div><span class="photo-cap">🤖 beep boop — hello, detective!</span></div>
+</div>
+</div>
+</section>
+
+<section data-label="Check-in">
+<div class="slide ss-lemon" data-screen-label="Check-in">
+<div class="bits" data-bits="12"></div>
+<div class="pad" style="padding:56px 88px 90px;flex-direction:row;gap:56px;align-items:center;z-index:2;">
+<div style="flex:1;">
+<span class="eyebrow">👋 Section 1 · Let’s Check In First</span>
+<div class="ws-plate" style="margin-top:22px;"><h2>How’s it going, detective?</h2></div>
+<ul class="itemlist" style="margin-top:30px;max-width:1080px;">
+<li class="item"><span class="iconcircle" style="background:var(--sp-aqua);">😊</span><span class="body">How are you <strong>feeling</strong> today?</span></li>
+<li class="item"><span class="iconcircle" style="background:var(--sp-gold);">⭐</span><span class="body">How was your weekend — and what was the <strong>highlight</strong>?</span></li>
+<li class="item"><span class="iconcircle" style="background:var(--sp-coral);">🎯</span><span class="body">What is one <strong>goal</strong> you have for the week ahead?</span></li>
+</ul>
+</div>
+<div style="flex:none;width:560px;">
+<div class="ss-bubble">Just chat it through together — jot a note if you’d like! 📝</div>
+<img class="motif pd-anim-bob" src="ai/cat-wifi.svg" alt="Grey tabby cat waving from behind a laptop" style="width:400px;display:block;margin:34px auto 0;">
+</div>
+</div>
+</div>
+</section>
+
+<section data-label="Read to Learn">
+<div class="slide ss-lav" data-screen-label="Read divider">
+<div class="bits" data-bits="12"></div>
+<div class="pad" style="justify-content:center;align-items:center;text-align:center;z-index:2;padding-bottom:110px;">
+<span class="eyebrow" style="align-self:center;">📖 Section 2 · Read to Learn</span>
+<h1 class="ss-title" style="margin-top:26px;font-size:112px;"><span class="c1">“The Thinking</span> <span class="c3">Machines”</span></h1>
+<div class="bots" style="margin-top:40px;"><img src="ai/robot-red.jpg" alt="Red toy robot"><img src="ai/robot-gold.jpg" alt="Golden toy robot"><img src="ai/robot-green.jpg" alt="Green toy robot"><img src="ai/robot-blue.jpg" alt="Blue toy robot"></div>
+<div class="sp-card tint-gold" style="margin-top:44px;max-width:1140px;"><p style="font-size:30px;font-weight:700;margin:0;color:var(--sp-ink);line-height:1.45;">🗣️ Read the <strong>whole text</strong> through first — from start to finish — then go back and try every <strong style="color:var(--ss-rose);">⚡ Word Challenge</strong>. Detective eyes open! 🔍</p></div>
+</div>
+</div>
+</section>
+
+<section data-label="Article · What is AI?">
+<div class="slide ss-paper" data-screen-label="Article what is AI">
+<div class="bits" data-bits="12"></div>
+<div class="pad" style="padding:46px 88px 40px;flex-direction:row;gap:46px;align-items:center;z-index:2;">
+<div style="flex:1.45;">
+<span class="subhead blue">What exactly is AI?</span>
+<div class="sp-card" style="margin-top:12px;padding:22px 36px;"><p class="reading" style="font-size:30px;">You have probably heard people talking about ‘AI’ — but what exactly is it? AI is short for <strong>Artificial Intelligence</strong>, and it means a computer or machine that can do clever things that normally need a human brain, such as learning, solving problems and understanding language. In other words, it is a machine that can ‘think’ in its own special way.</p></div>
+<div class="mission" style="margin-top:14px;padding:14px 30px 16px;"><span class="mtag">⚡ Word Challenge</span><p class="mbody" style="font-size:26px;"><strong>Artificial</strong> means <strong>made by people</strong>, not by nature. Can you think of other artificial things? (artificial grass, artificial flowers…) 🌸</p></div>
+</div>
+<div style="flex:none;width:560px;"><div class="kh-frame" style="transform:rotate(1.8deg);--h:560px;"><img src="ai/robot-gold.jpg" alt="A golden toy robot standing very still, as if thinking"></div><span class="photo-cap">🤔 a machine that can think?</span></div>
+</div>
+</div>
+</section>
+
+<section data-label="Article · How does it learn?">
+<div class="slide ss-lemon" data-screen-label="Article how it learns">
+<div class="pad" style="padding:46px 88px 80px;flex-direction:row;gap:46px;align-items:center;z-index:2;">
+<div style="flex:1.45;">
+<span class="subhead gold">How does it learn?</span>
+<div class="sp-card" style="margin-top:12px;padding:22px 36px;"><p class="reading" style="font-size:29px;">A human child learns by looking, listening and practising again and again. In a surprisingly similar way, an AI learns by studying huge amounts of information. Soaking it all up like a sponge soaks up water, the computer slowly begins to spot patterns. After seeing thousands of photographs of cats, for example, it can cleverly recognise a cat it has never seen before. The more it practises, the better it becomes.</p></div>
+<div class="mission" style="margin-top:14px;padding:14px 30px 16px;"><span class="mtag">⚡ Word Challenge</span><p class="mbody" style="font-size:26px;">To <strong>recognise</strong> something means to <strong>know it</strong> because you have seen it before. Could you recognise your best friend from their <strong>voice</strong> alone? 👂</p></div>
+</div>
+<div style="flex:none;width:540px;text-align:center;">
+<div class="ss-bubble" style="font-size:28px;">Cat… cat… cat… <strong>CAT!</strong> I think I’ve got it! 🐱</div>
+<img class="motif pd-anim-bob" src="ai/cat-laptop.svg" alt="Grey tabby cat studying on a purple laptop" style="width:420px;display:block;margin:26px auto 0;">
+</div>
+</div>
+</div>
+</section>
+
+<section data-label="Think like an AI!">
+<div class="slide ss-pink" data-screen-label="Pattern game">
+<div class="bits" data-bits="10"></div>
+<img class="motif pd-anim-bob" src="ai/cat-vr.svg" alt="" style="position:absolute;width:230px;right:70px;top:30px;z-index:5;">
+<div class="pad" style="padding:50px 88px 100px;justify-content:center;z-index:2;">
+<span class="eyebrow">🧠 Mini Game · Think Like an AI!</span>
+<h2 class="head" style="margin-top:18px;font-size:62px;">Spot the pattern — what comes next?</h2>
+<div class="pat">
+<div class="patr"><span class="n">1</span><span class="t">🐱</span><span class="t">🤖</span><span class="t">🐱</span><span class="t">🤖</span><span class="t">🐱</span><span class="t q">?</span></div>
+<div class="patr" style="--hue:#8FD3F4;"><span class="n">2</span><span class="t">⭐</span><span class="t">⭐</span><span class="t">⚡</span><span class="t">⭐</span><span class="t">⭐</span><span class="t">⚡</span><span class="t">⭐</span><span class="t q">?</span></div>
+<div class="patr" style="--hue:#FFB8C6;"><span class="n">3</span><span class="t">🍎</span><span class="t">🍌</span><span class="t">🍌</span><span class="t">🍎</span><span class="t">🍌</span><span class="t">🍌</span><span class="t">🍎</span><span class="t q">?</span></div>
+</div>
+<p class="lead" style="margin-top:24px;font-weight:700;font-size:28px;">That’s exactly what an AI does — it spots <strong>patterns</strong>, millions of times over! 🤖</p>
+</div>
+</div>
+</section>
+
+<section data-label="Article · Where did it begin?">
+<div class="slide ss-paper" data-screen-label="Article Turing">
+<div class="bits" data-bits="12"></div>
+<div class="pad" style="padding:46px 88px 40px;flex-direction:row;gap:56px;align-items:center;z-index:2;">
+<div style="flex:1.45;">
+<span class="subhead mars">Where did it begin?</span>
+<div class="sp-card" style="margin-top:12px;padding:22px 36px;"><p class="reading" style="font-size:29px;">People have dreamed about thinking machines for a very long time. One of the first to imagine them was a brilliant British scientist named <strong>Alan Turing</strong>, who asked a famous question: could a machine ever truly think? For many years this was only an idea in Britain and beyond, but as computers grew faster and cleverer, that dream gradually turned into reality.</p></div>
+<div class="mission" style="margin-top:14px;padding:14px 30px 16px;"><span class="mtag">⚡ Word Challenge</span><p class="mbody" style="font-size:26px;"><strong>Brilliant</strong> = very, very clever! 💡 Can you think of <strong>three more</strong> words that mean clever?</p></div>
+</div>
+<div style="flex:none;width:540px;text-align:center;">
+<div class="qbub">Could a machine ever truly <span style="color:var(--ss-rose);">think</span>? 🤔</div>
+<img class="motif pd-anim-bob" src="ai/cat-computer.svg" alt="Grey tabby cat peeking out from behind an old computer" style="width:400px;display:block;margin:56px auto 0;">
+</div>
+</div>
+</div>
+</section>
+
+<section data-label="Article · AI all around us">
+<div class="slide ss-lemon" data-screen-label="Article AI around us">
+<div class="pad" style="padding:46px 88px 80px;flex-direction:row;gap:46px;align-items:center;z-index:2;">
+<div style="flex:1.4;">
+<span class="subhead blue">AI all around us</span>
+<div class="sp-card" style="margin-top:12px;padding:22px 36px;"><p class="reading" style="font-size:28px;">Today, AI quietly helps us in all sorts of ways. It suggests which film you might enjoy, it helps doctors spot illnesses, and it can even translate languages instantly. AI also helps robots do difficult jobs — some robots explore the bottom of the ocean, and others have travelled all the way to <strong>Mars</strong> to help scientists at <strong>NASA</strong> study the Red Planet.</p></div>
+<div class="mission" style="margin-top:14px;padding:14px 30px 16px;"><span class="mtag">⚡ Word Challenge</span><p class="mbody" style="font-size:26px;">To <strong>translate</strong> means to change words into <strong>another language</strong>. How do you say “hello” in another language? 👋</p></div>
+</div>
+<div style="flex:none;width:600px;" class="aiu">
+<div style="--hue:#FFF;"><img src="ai/cat-tablet.svg" alt=""><span>🎬 picks films</span></div>
+<div style="--hue:#D7F5E1;--tilt:1deg;"><img src="ai/cat-science.svg" alt=""><span>🩺 helps doctors</span></div>
+<div style="--hue:#E8F3FB;--tilt:1deg;"><img src="ai/cat-chat.svg" alt=""><span>🌍 translates</span></div>
+<div style="--hue:#FFE0E8;"><img src="ai/cat-telescope.svg" alt=""><span>🚀 explores Mars</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<section data-label="Article · Clever, but not human">
+<div class="slide ss-paper" data-screen-label="Article not human">
+<div class="bits" data-bits="12"></div>
+<div class="pad" style="padding:46px 88px 40px;flex-direction:row;gap:46px;align-items:center;z-index:2;">
+<div style="flex:1.45;">
+<span class="subhead gold">Clever, but not human</span>
+<div class="sp-card" style="margin-top:12px;padding:22px 36px;"><p class="reading" style="font-size:28px;">As amazing as it is, an AI is not alive and it does not have real feelings, imagination or wisdom like a person does. It is a powerful tool, and like any tool, it must be used carefully and kindly. If we are thoughtful about how we build and use it, AI could help people solve some of the biggest problems in the world — and that is a genuinely exciting thought!</p></div>
+<div class="mission" style="margin-top:14px;padding:14px 30px 16px;"><span class="mtag">⚡ Word Challenge</span><p class="mbody" style="font-size:26px;"><strong>Wisdom</strong> = knowing what is good and right to do. Who is the <strong>wisest</strong> person you know? 🦉</p></div>
+</div>
+<div style="flex:none;width:540px;"><div class="kh-frame" style="transform:rotate(-1.8deg);--h:560px;"><img src="ai/robot-red.jpg" alt="A red toy robot with a dark screen face"></div><span class="photo-cap">❤️ clever… but no real feelings!</span></div>
+</div>
+</div>
+</section>
+
+<section data-label="Comprehension · Part A">
+<div class="slide ss-lemon" data-screen-label="Comprehension A">
+<img class="motif pd-anim-bob" src="stickers/faces/thoughtful.png" alt="Thoughtful cat sticker" style="position:absolute;width:220px;right:60px;bottom:70px;z-index:5;">
+<div class="pad" style="padding:40px 88px 80px;justify-content:flex-start;z-index:2;">
+<div class="sec-row"><span class="sec-badge" style="--hue:var(--sp-mars);color:#fff;">3</span><span class="sec-name">Clue Hunt A — Answer in full sentences</span><span class="sec-note">6 questions</span></div>
+<p class="lead" style="margin-top:10px;font-weight:700;font-size:28px;">Read each question twice, then <strong>turn the question around</strong> to start your answer!</p>
+<ul class="itemlist compact" style="margin-top:16px;max-width:1460px;gap:12px;">
+<li class="item"><span class="roundel sm" style="--badge:var(--sp-gold);"><span class="num">1</span></span><span class="body">What do the letters <strong>‘AI’</strong> stand for?</span></li>
+<li class="item"><span class="roundel sm" style="--badge:var(--sp-aqua);"><span class="num">2</span></span><span class="body">How does an AI <strong>learn</strong>, according to the text?</span></li>
+<li class="item"><span class="roundel sm" style="--badge:var(--sp-lav);"><span class="num">3</span></span><span class="body">Which <strong>British scientist</strong> imagined thinking machines, and what <strong>question</strong> did he ask?</span></li>
+<li class="item"><span class="roundel sm" style="--badge:var(--sp-coral);"><span class="num">4</span></span><span class="body">Give <strong>two ways</strong> that AI helps people today.</span></li>
+<li class="item"><span class="roundel sm" style="--badge:var(--sp-gold);"><span class="num">5</span></span><span class="body">Why does the text say an AI is <strong>‘not human’</strong>?</span></li>
+<li class="item"><span class="roundel sm" style="--badge:var(--sp-mars);"><span class="num" style="color:#fff;">6</span></span><span class="body"><strong>Think deeper:</strong> Why do you think the text says AI ‘must be used <strong>carefully and kindly</strong>’?</span></li>
+</ul>
+</div>
+</div>
+</section>
+
+<section data-label="Comprehension · Word Hunt">
+<div class="slide ss-pink" data-screen-label="Word Hunt B">
+<div class="bits" data-bits="10"></div>
+<img class="motif pd-anim-bob" src="stickers/detective/magnifying-glass.png" alt="" style="position:absolute;width:180px;right:70px;top:30px;z-index:5;">
+<div class="pad" style="padding:44px 88px 90px;justify-content:center;z-index:2;">
+<div class="sec-row"><span class="sec-badge" style="--hue:var(--sp-mars);color:#fff;">3</span><span class="sec-name">Clue Hunt B — Word Hunt! 🔍</span><span class="sec-note">look back in the text</span></div>
+<div class="px tight">
+<div class="pxr" style="--hue:#FFD86B;"><span class="n">1</span><span class="s sm">Five <strong>VERBS</strong></span><span class="ln f"></span></div>
+<div class="pxr" style="--hue:#8FD3F4;--tilt:.4deg;"><span class="n">2</span><span class="s sm">Three <strong>ADVERBS</strong></span><span class="ln f"></span></div>
+<div class="pxr" style="--hue:#FFB8C6;"><span class="n">3</span><span class="s sm">Three <strong>PROPER NOUNS</strong></span><span class="ln f"></span></div>
+<div class="pxr" style="--hue:#84E6A4;--tilt:.4deg;"><span class="n">4</span><span class="s sm">One <strong>ABSTRACT NOUN</strong></span><span class="ln f"></span></div>
+<div class="pxr" style="--hue:#C9B6FF;"><span class="n">5</span><span class="s sm">One <strong>PLURAL NOUN</strong></span><span class="ln f"></span></div>
+<div class="pxr" style="--hue:#FFD3B8;--tilt:.4deg;"><span class="n">6</span><span class="s sm">A <strong>FIGURE OF SPEECH</strong> — write it out</span><span class="ln f"></span></div>
+<div class="pxr" style="--hue:#FFF5CC;"><span class="n">7</span><span class="s sm">What <strong>TYPE</strong> of figure of speech is it?</span><span class="ln f"></span></div>
+</div>
+</div>
+</div>
+</section>
+
+<section data-label="Idioms divider">
+<div class="slide ss-aqua" data-screen-label="Idioms divider">
+<div class="bits" data-bits="14" data-left="1"></div>
+<div class="pad" style="padding:60px 88px 110px;flex-direction:row;gap:60px;align-items:center;z-index:2;">
+<div style="flex:1;">
+<span class="eyebrow">🥚 Section 4 · Personality Idioms</span>
+<h1 class="ss-title" style="margin-top:26px;font-size:108px;"><span class="c1">What Are</span><br><span class="c3">You Like?</span></h1>
+<p class="lead" style="margin-top:24px;max-width:960px;font-weight:700;font-size:32px;">An <strong>idiom</strong> is a colourful phrase that doesn’t mean exactly what the words say. Lots of idioms describe what a <strong>person</strong> is like! 🕵️</p>
+</div>
+<div class="gcl"><span style="--hue:#FFF5CC;--r:-8deg;left:40px;top:20px;font-size:110px;">🥚</span><span style="--hue:#FFD3B8;--r:6deg;left:330px;top:0;font-size:110px;">🍪</span><span style="--hue:#FFD86B;--r:4deg;left:0;top:250px;font-size:110px;">⚡</span><span style="--hue:#8FD3F4;--r:-5deg;left:240px;top:230px;width:180px;height:180px;font-size:96px;">🚀</span><span style="--hue:#84E6A4;--r:7deg;left:440px;top:260px;width:180px;height:180px;font-size:96px;">🦫</span><span style="--hue:#FFB8C6;--r:-4deg;left:160px;top:440px;font-size:110px;">⛺</span><span style="--hue:#C9B6FF;--r:5deg;left:400px;top:470px;width:180px;height:160px;font-size:96px;">👀</span></div>
+</div>
+</div>
+</section>
+
+<section data-label="Idioms to know 1">
+<div class="slide ss-paper" data-screen-label="Idioms 1">
+<div class="bits" data-bits="10"></div>
+<div class="pad" style="padding:46px 88px 70px;justify-content:center;z-index:2;">
+<div class="sec-row"><span class="sec-badge" style="--hue:var(--sp-aqua);">4</span><span class="sec-name">Personality Idioms to Know 🗝️</span><span class="sec-note">1–6 of 12</span></div>
+<div class="id6">
+<div class="idc"><span class="e" style="--hue:#FFF5CC;">🥚</span><div><h3>a good egg</h3><p>a kind, trustworthy person</p></div></div>
+<div class="idc" style="--tilt:.8deg;"><span class="e" style="--hue:#FFD3B8;">🍪</span><div><h3>a tough cookie</h3><p>someone strong who doesn’t give up</p></div></div>
+<div class="idc"><span class="e" style="--hue:#FFD86B;">⚡</span><div><h3>a bright spark</h3><p>a clever person</p></div></div>
+<div class="idc" style="--tilt:.8deg;"><span class="e" style="--hue:#8FD3F4;">🚀</span><div><h3>a go-getter</h3><p>someone ambitious who makes things happen</p></div></div>
+<div class="idc"><span class="e" style="--hue:#84E6A4;">🦫</span><div><h3>an eager beaver</h3><p>a keen, hard worker</p></div></div>
+<div class="idc" style="--tilt:.8deg;"><span class="e" style="--hue:#FFB8C6;">⛺</span><div><h3>a happy camper</h3><p>someone content and cheerful</p></div></div>
+</div>
+</div>
+</div>
+</section>
+
+<section data-label="Idioms to know 2">
+<div class="slide ss-lemon" data-screen-label="Idioms 2">
+<div class="pad" style="padding:46px 88px 70px;justify-content:center;z-index:2;">
+<div class="sec-row"><span class="sec-badge" style="--hue:var(--sp-aqua);">4</span><span class="sec-name">Personality Idioms to Know 🗝️</span><span class="sec-note">7–12 of 12</span></div>
+<div class="id6">
+<div class="idc"><span class="e" style="--hue:#84E6A4;">🌍</span><div><h3>down-to-earth</h3><p>sensible and practical</p></div></div>
+<div class="idc" style="--tilt:.8deg;"><span class="e" style="--hue:#FFB8C6;">🎉</span><div><h3>a party animal</h3><p>someone who loves being sociable</p></div></div>
+<div class="idc"><span class="e" style="--hue:#8FD3F4;">🧰</span><div><h3>a jack of all trades</h3><p>good at many different things</p></div></div>
+<div class="idc" style="--tilt:.8deg;"><span class="e" style="--hue:#C9B6FF;">👀</span><div><h3>a nosey parker</h3><p>someone a bit too curious!</p></div></div>
+<div class="idc"><span class="e" style="--hue:#BFE3F7;">🌧️</span><div><h3>a wet blanket</h3><p>someone who spoils the fun</p></div></div>
+<div class="idc" style="--tilt:.8deg;"><span class="e" style="--hue:#FFD86B;">😏</span><div><h3>a smart alec</h3><p>a cheeky know-it-all</p></div></div>
+</div>
+</div>
+</div>
+</section>
+
+<section data-label="A · Match the idioms">
+<div class="slide ss-mint" data-screen-label="Idioms A match">
+<div class="bits" data-bits="10"></div>
+<div class="pad" style="padding:36px 88px 80px;justify-content:center;z-index:2;">
+<div class="sec-row"><span class="sec-badge" style="--hue:var(--sp-aqua);">4</span><span class="sec-name">Match It Up! 🧩</span><span class="sec-note">A · 6</span></div>
+<p class="lead" style="margin-top:12px;font-weight:700;font-size:30px;">Match each idiom to its meaning — write the <strong>letter</strong> in the box.</p>
+<div class="mt">
+<div class="mtc">
+<div class="mtr" style="--hue:#FFF5CC;"><span class="n">1</span><span class="s">a good egg 🥚</span><span class="bx"></span></div>
+<div class="mtr" style="--hue:#FFD3B8;--tilt:.4deg;"><span class="n">2</span><span class="s">a tough cookie 🍪</span><span class="bx"></span></div>
+<div class="mtr" style="--hue:#FFD86B;"><span class="n">3</span><span class="s">a bright spark ⚡</span><span class="bx"></span></div>
+<div class="mtr" style="--hue:#84E6A4;--tilt:.4deg;"><span class="n">4</span><span class="s">an eager beaver 🦫</span><span class="bx"></span></div>
+<div class="mtr" style="--hue:#C9B6FF;"><span class="n">5</span><span class="s">down-to-earth 🌍</span><span class="bx"></span></div>
+<div class="mtr" style="--hue:#8FD3F4;--tilt:.4deg;"><span class="n">6</span><span class="s">a go-getter 🚀</span><span class="bx"></span></div>
+</div>
+<div class="mtc">
+<div class="mtr" style="--hue:#FFB8C6;--tilt:.4deg;"><span class="n">a</span><span class="s">a clever person</span></div>
+<div class="mtr" style="--hue:#FFB8C6;"><span class="n">b</span><span class="s">a keen, hard worker</span></div>
+<div class="mtr" style="--hue:#FFB8C6;--tilt:.4deg;"><span class="n">c</span><span class="s">a kind, trustworthy person</span></div>
+<div class="mtr" style="--hue:#FFB8C6;"><span class="n">d</span><span class="s">sensible and practical</span></div>
+<div class="mtr" style="--hue:#FFB8C6;--tilt:.4deg;"><span class="n">e</span><span class="s">someone strong who never gives up</span></div>
+<div class="mtr" style="--hue:#FFB8C6;"><span class="n">f</span><span class="s">someone ambitious who makes things happen</span></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section data-label="B · Complete the sentence">
+<div class="slide ss-paper" data-screen-label="Idioms B complete">
+<div class="bits" data-bits="10"></div>
+<img class="motif pd-anim-bob" src="stickers/school/writing.png" alt="" style="position:absolute;width:180px;right:70px;top:34px;z-index:5;">
+<div class="pad" style="padding:50px 88px 100px;justify-content:center;z-index:2;">
+<div class="sec-row"><span class="sec-badge" style="--hue:var(--sp-aqua);">4</span><span class="sec-name">Fill the Gap! ✏️</span><span class="sec-note">B · 4</span></div>
+<p class="lead" style="margin-top:12px;font-weight:700;font-size:30px;">Complete each sentence with an <strong>idiom</strong> that fits.</p>
+<div class="px" style="gap:20px;">
+<div class="pxr" style="--hue:#FFD86B;"><span class="n">1</span><span class="s sm">She never gives up, even when things are hard — she’s a real <span class="gap w"></span> .</span></div>
+<div class="pxr" style="--hue:#8FD3F4;--tilt:.5deg;"><span class="n">2</span><span class="s sm">He always has brilliant ideas in class; what a <span class="gap w"></span> !</span></div>
+<div class="pxr" style="--hue:#FFB8C6;"><span class="n">3</span><span class="s sm">My gran is so kind and always helps everyone — she’s a <span class="gap w"></span> .</span></div>
+<div class="pxr" style="--hue:#84E6A4;--tilt:.5deg;"><span class="n">4</span><span class="s sm">He works harder than anyone and is first to volunteer — a true <span class="gap w"></span> .</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<section data-label="C · Your own sentences">
+<div class="slide ss-pink" data-screen-label="Idioms C own sentences">
+<div class="bits" data-bits="10"></div>
+<div class="pad" style="padding:50px 88px 100px;flex-direction:row;gap:50px;align-items:center;z-index:2;">
+<div style="flex:1;">
+<div class="sec-row"><span class="sec-badge" style="--hue:var(--sp-aqua);">4</span><span class="sec-name">Your Turn, Writer! 📝</span><span class="sec-note">C · 3</span></div>
+<p class="lead" style="margin-top:12px;font-weight:700;font-size:30px;">Write a sentence of your <strong>own</strong> for each idiom.</p>
+<div class="px" style="gap:30px;">
+<div class="pxr" style="--hue:#8FD3F4;"><span class="lbl" style="--hue:#8FD3F4;">🚀 a go-getter</span><span class="ln f"></span></div>
+<div class="pxr" style="--tilt:.5deg;"><span class="lbl" style="--hue:#84E6A4;">🌍 down-to-earth</span><span class="ln f"></span></div>
+<div class="pxr"><span class="lbl" style="--hue:#FFB8C6;">⛺ a happy camper</span><span class="ln f"></span></div>
+</div>
+</div>
+<div style="flex:none;width:380px;">
+<div class="ss-bubble" style="font-size:27px;">Make it about <strong>you</strong>, a friend — or even a robot! 🤖</div>
+<img class="motif pd-anim-bob" src="ai/cat-usb.svg" alt="Happy cat holding a USB stick" style="width:300px;display:block;margin:24px auto 0;">
+</div>
+</div>
+</div>
+</section>
+
+<section data-label="D · Think of someone">
+<div class="slide ss-lemon" data-screen-label="Idioms D someone">
+<div class="pad" style="padding:46px 88px 90px;justify-content:center;z-index:2;">
+<div class="sec-row"><span class="sec-badge" style="--hue:var(--sp-aqua);">4</span><span class="sec-name">Who Do You Know? 🕵️</span><span class="sec-note">D · 4</span></div>
+<p class="lead" style="margin-top:12px;font-weight:700;font-size:29px;">Name a person you know (or a character from a book or film) who fits — and say <strong>why</strong> in a few words.</p>
+<div class="px tight">
+<div class="pxr" style="--hue:#FFD3B8;"><span class="n">1</span><span class="s sm" style="flex:none;">Who is a <strong>tough cookie</strong>? 🍪</span><span class="ln f"></span></div>
+<div class="pxr" style="--hue:#FFD86B;--tilt:.4deg;"><span class="n">2</span><span class="s sm" style="flex:none;">Who is a <strong>bright spark</strong>? ⚡</span><span class="ln f"></span></div>
+<div class="pxr" style="--hue:#FFF5CC;"><span class="n">3</span><span class="s sm" style="flex:none;">Who is a <strong>good egg</strong>? 🥚</span><span class="ln f"></span></div>
+<div class="pxr" style="--hue:#84E6A4;--tilt:.4deg;"><span class="n">4</span><span class="s sm" style="flex:none;">Who is <strong>down-to-earth</strong>? 🌍</span><span class="ln f"></span></div>
+</div>
+<div class="sp-card tint-gold" style="margin-top:26px;max-width:1640px;padding:16px 30px;background:#fff;"><p style="font-size:27px;font-weight:700;margin:0;color:var(--sp-ink);line-height:1.45;">★ <strong>Stretch · fast finishers:</strong> choose an idiom from the big list and write a short, <strong>funny description</strong> of an imaginary character who is exactly like it! 😂</p></div>
+</div>
+</div>
+</section>
+
+<section data-label="Homework &amp; Exit Ticket">
+<div class="slide ss-aqua" data-screen-label="Homework">
+<img class="motif pd-anim-bob" src="stickers/school/backpack.png" alt="Cat with a backpack sticker" style="position:absolute;width:210px;right:70px;top:30px;z-index:5;">
+<div class="pad" style="padding:46px 88px 90px;justify-content:center;z-index:2;">
+<span class="eyebrow">🎒 Section 5 · Homework Missions</span>
+<ul class="itemlist compact" style="margin-top:20px;max-width:1420px;gap:16px;">
+<li class="item"><span class="roundel sm" style="--badge:var(--sp-gold);"><span class="num">1</span></span><span class="body">Choose <strong>five personality idioms</strong> and write a sentence for each one. 🥚</span></li>
+<li class="item"><span class="roundel sm" style="--badge:var(--sp-aqua);"><span class="num">2</span></span><span class="body">Write <strong>four sentences</strong> about AI: what it is, how it learns, one way it helps people, and one way it is different from a human. 🤖</span></li>
+<li class="item"><span class="roundel sm" style="--badge:var(--sp-coral);"><span class="num">3</span></span><span class="body">Find <strong>three verbs</strong>, <strong>two adverbs</strong> and <strong>one abstract noun</strong> in a book you are reading. 📚</span></li>
+</ul>
+<div class="mission" style="margin-top:26px;max-width:1420px;padding:16px 30px 18px;"><span class="mtag">🎟️ Exit ticket · last 3 minutes</span><p class="mbody" style="font-size:28px;">Tell me without looking: what does <strong>AI</strong> stand for? And what is a <strong>‘good egg’</strong>? 🥚🤔</p></div>
+</div>
+</div>
+</section>
+
+<section data-label="Case Closed">
+<div class="slide ss-mint" data-screen-label="Closing">
+<div class="bits" data-bits="14" data-left="1"></div>
+<div class="pad" style="padding:60px 88px 110px;flex-direction:row;gap:60px;align-items:center;z-index:2;">
+<div style="flex:1;">
+<span class="eyebrow">✨ Case Closed · Lesson 46</span>
+<h1 class="ss-title" style="margin-top:26px;font-size:112px;"><span class="c1">What a</span><br><span class="c3">Bright Spark!</span></h1>
+<p class="lead" style="margin-top:22px;max-width:1000px;font-weight:700;font-size:32px;">You found out how <strong>thinking machines</strong> learn, met <strong>Alan Turing</strong>, hunted for verbs and adverbs, and learnt <strong>twelve</strong> personality idioms! ⭐🐾</p>
+<p class="lead" style="margin-top:18px;font-weight:800;font-size:32px;">🎮 Now… time for some games! ➜</p>
+</div>
+<div style="flex:none;width:600px;"><div class="kh-frame" style="transform:rotate(-2deg);--h:540px;"><img src="ai/robot-green.jpg" alt="A green toy robot standing proudly"></div><span class="photo-cap">🤖 see you next time!</span></div>
+</div>
+</div>
+</section>
+
+<section data-label="Games Corner">
+<div class="slide ss-lemon" data-screen-label="Games Corner">
+<div class="bits" data-bits="12"></div>
+<img class="motif pd-anim-bob" src="ai/cat-gamepad.svg" alt="" style="position:absolute;width:230px;right:70px;top:36px;z-index:5;">
+<div class="pad" style="padding:52px 88px 70px 96px;justify-content:center;z-index:2;">
+<span class="eyebrow">🎮 Games Corner · Robot Lab!</span>
+<h2 class="head" style="margin-top:22px;font-size:72px;">Pick a game — you’ve earned it!</h2>
+<div class="gm8"><a class="pd-btn pd-btn--pink" href="bot-connect-4.html" target="_blank" rel="noopener">🔴 Bot Connect 4</a><a class="pd-btn pd-btn--aqua" href="ai-word-search.html" target="_blank" rel="noopener">🔍 AI Word Search</a><a class="pd-btn pd-btn--yellow" href="feed-the-robot.html" target="_blank" rel="noopener">🔋 Feed the Robot</a><a class="pd-btn pd-btn--mint" href="bolt-catch.html" target="_blank" rel="noopener">⚡ Bolt Catch</a><a class="pd-btn pd-btn--pink" href="whack-a-glitch.html" target="_blank" rel="noopener">🔨 Whack-a-Glitch</a><a class="pd-btn pd-btn--aqua" href="mars-rover-maze.html" target="_blank" rel="noopener">🚀 Mars Rover Maze</a><a class="pd-btn pd-btn--yellow" href="robot-shootout.html" target="_blank" rel="noopener">⚽ Robot Shootout</a><a class="pd-btn pd-btn--mint" href="idiom-memory-match.html" target="_blank" rel="noopener">🃏 Idiom Match</a></div>
+</div>
+</div>
+</section>
+
+</deck-stage>
+<script src="slides/deck-stage.js"></script>
+<script>
+(function(){
+function rnd(a,b){return a+Math.random()*(b-a);}
+var SH=['b1','px','b0','nd','bt','b1','px'],DARK=['#84E6A4','#8FD3F4','#84E6A4','#FFD86B','#8FD3F4'],LIGHT=['#127C7A','#3E63C8','#0C5A48','#2E9E6B','#3E63C8'];
+document.querySelectorAll('.bits[data-bits]').forEach(function(box){
+var slide=box.closest('.slide'),n=parseInt(box.dataset.bits||'12',10),leftOnly=box.dataset.left;
+var cols=(slide.classList.contains('ss-mint')||slide.classList.contains('ss-lav')||slide.classList.contains('ss-aqua'))?DARK:LIGHT,made=0,tries=0;
+n=Math.min(n,leftOnly?12:9);while(made<n&&tries<1500){tries++;var x=rnd(-1,97),y=rnd(-2,80);
+if(y>80)continue;if(leftOnly){if(x>46||y>6)continue;}else if(y>6&&x>2.2&&x<96.6)continue;
+var el=document.createElement('i');
+var sh=SH[made%SH.length];el.className='oc '+sh;el.style.cssText='font-size:'+rnd(24,40).toFixed(0)+'px;--c:'+cols[made%cols.length]+';--r:'+rnd(-40,40).toFixed(0)+'deg;';
+el.style.left=x.toFixed(2)+'%';el.style.top=y.toFixed(2)+'%';el.style.animationDelay='-'+rnd(0,3).toFixed(1)+'s';
+box.appendChild(el);made++;}
+});
+})();
+</script>
+<button id="presentBtn" type="button" aria-label="Present fullscreen" style="position:fixed;top:18px;right:18px;z-index:2147483647;font-family:'Bowlby One SC','Baloo 2',sans-serif;font-size:19px;color:#0C5A48;background:#FFD86B;border:4px solid #0C5A48;border-radius:999px;padding:11px 24px;box-shadow:-3px 6px 0 #0C5A48;cursor:pointer;">⛶&nbsp; Present</button>
+<script>
+(function(){
+var deck=document.querySelector('deck-stage');var btn=document.getElementById('presentBtn');
+function inFs(){return document.fullscreenElement||document.webkitFullscreenElement;}
+btn.addEventListener('click',function(){if(!inFs()){var el=document.documentElement;var req=el.requestFullscreen||el.webkitRequestFullscreen;if(req){req.call(el);}else{deck.setAttribute('no-rail','');btn.style.display='none';}}else{(document.exitFullscreen||document.webkitExitFullscreen).call(document);}});
+function sync(){if(inFs()){deck.setAttribute('no-rail','');btn.style.display='none';}else{deck.removeAttribute('no-rail');btn.style.display='';}}
+document.addEventListener('fullscreenchange',sync);document.addEventListener('webkitfullscreenchange',sync);
+})();
+</script>
+</body>
+</html>
